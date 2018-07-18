@@ -7,6 +7,12 @@ $ cd KelKannes
 $ composer install
 ```
 
+## Strong dependencies
+* ``mysql``
+* ``php7``
+* ``symfony 4``
+* ``composer``
+
 ## Configuration
 Define environment variables like ``cat .env.dist > .env``.
 
