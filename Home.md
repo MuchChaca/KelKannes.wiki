@@ -35,5 +35,5 @@ Just run:
 $ heroku local gen-doc-start
 ```
 
-:point_right: More about available ``heroku`` commands [here]()
+:point_right: More about available ``heroku`` commands [here](https://github.com/MuchChaca/KelKannes/wiki/Heroku)
 
