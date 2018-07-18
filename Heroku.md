@@ -1,4 +1,15 @@
-# Heroku notes
+
+## Table of content
+<!-- TOC -->
+
+- [Login to heroku](#login-to-heroku)
+- [Push from a different branch](#push-from-a-different-branch)
+- [Run locally](#run-locally)
+- [Build locally](#build-locally)
+- [Build & run locally](#build--run-locally)
+- [Available commands](#available-commands)
+
+<!-- /TOC -->
 
 ## Login to heroku
 ```bash
