@@ -1,4 +1,18 @@
-# Installation
+## Table of content
+<!-- TOC -->
+
+- [Installation](#installation)
+	- [Strong dependencies](#strong-dependencies)
+	- [Configuration](#configuration)
+	- [Consult documentation](#consult-documentation)
+		- [Database](#database)
+		- [UML](#uml)
+		- [App flow](#app-flow)
+		- [Code's documentation (PHPdoc)](#codes-documentation-phpdoc)
+
+<!-- /TOC -->
+
+## Installation
 ```bash
 # Download project
 $ git clone https://github.com/MuchChaca/KelKannes.git
