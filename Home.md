@@ -1,6 +1,8 @@
 # Accueil
 > :warning: Cette page est l'une des seules en francais
 
+*More about usage at [http://muchchaca.github.io/KelKannes](http://muchchaca.github.io/KelKannes)*
+
 <!-- TOC -->
 
 - [Cas (FR)](#cas-fr)
